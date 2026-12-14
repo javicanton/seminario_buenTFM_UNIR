@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Taller de autoaprendizaje ¿Intervenir o investigar? Claves prácticas para delimitar el problema, formular objetivos y hacer un buen TFM. Máster Universitario en Intervención Social Familiar Sistémica.">
+  <title>¿Intervenir o investigar? Taller TFM</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="cabecera-interior">
+      <a class="marca" href="#/inicio">
+        <img alt="" width="128" height="40" data-logo="white" onerror="this.classList.add('sin-archivo')" src="assets/logo_white.png">
+        <span>Taller TFM</span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="menu-principal">
+        <span class="nav-toggle-icono" aria-hidden="true"><span></span><span></span><span></span></span>
+        Menú
+      </button>
+      <nav id="menu-principal" class="menu" aria-label="Principal" data-abierto="false">
+        <ul class="menu-lista">
+          <li><a href="#/inicio" data-ruta="inicio">Inicio</a></li>
+          <li class="menu-paradas">
+            <button type="button" class="submenu-toggle" id="submenu-toggle" aria-expanded="false" aria-controls="submenu-paradas">Paradas</button>
+            <ul id="submenu-paradas" class="submenu"></ul>
+          </li>
+          <li><a href="#/idea" data-ruta="idea">Idea central</a></li>
+          <li><a href="#/preguntas" data-ruta="preguntas">Preguntas</a></li>
+          <li><a href="#/glosario" data-ruta="glosario">Glosario</a></li>
+          <li><a href="#/cierre" data-ruta="cierre">Cierre</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div id="barra-parada" class="barra-parada" hidden></div>
+  <main id="contenido" tabindex="-1"></main>
+  <footer class="pie">
+    <div class="pie-interior">
+      <p class="pie-nombre">M.U. en Intervención Social Familiar Sistémica</p>
+      <p>Taller de Javier Cantón · <a href="https://javiercanton.com">javiercanton.com</a></p>
+      <button type="button" class="btn btn-secundario" id="btn-reiniciar">Reiniciar progreso</button>
+    </div>
+  </footer>
+  <dialog id="dialogo-reinicio" aria-labelledby="dialogo-reinicio-titulo">
+    <h2 id="dialogo-reinicio-titulo">Reiniciar el progreso</h2>
+    <p>Se borrará lo guardado en este navegador: paradas visitadas, ejercicios hechos y casillas de la lista de revisión.</p>
+    <div class="dialogo-acciones">
+      <button type="button" class="btn btn-secundario" id="reinicio-cancelar">Cancelar</button>
+      <button type="button" class="btn btn-granate" id="reinicio-confirmar">Borrar progreso</button>
+    </div>
+  </dialog>
+  <p class="aviso-vivo" aria-live="polite" id="aviso-vivo"></p>
+  <noscript>
+    <p class="noscript">Para recorrer el taller hace falta JavaScript. La web no usa analítica ni cookies.</p>
+  </noscript>
+  <script src="data/contenido.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
