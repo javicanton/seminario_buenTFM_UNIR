@@ -696,6 +696,22 @@ main:focus { outline: none; }
   max-height: 32rem;
 }
 
+.gif-reaccion {
+  max-width: 28rem;
+  margin-left: auto;
+  margin-right: auto;
+  background: transparent;
+}
+
+.gif-reaccion img,
+.gif-reaccion canvas {
+  max-height: 16rem;
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  background: transparent;
+}
+
 @keyframes entrar {
   from { opacity: 0; transform: translateY(8px); }
   to { opacity: 1; transform: none; }
